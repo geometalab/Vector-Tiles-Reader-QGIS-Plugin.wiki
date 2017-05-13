@@ -11,7 +11,7 @@
 
 ## Options
 ### Tile Limit
-If enabled, this is the maximum number of tiles, that will be loaded from the source. If this limit is hit, i.e. if there are more tiles that could be loaded, a notification will be shown in QGIS.
+If the option *Limit the number of loaded tiles" is enabled, this is the maximum number of tiles, that will be loaded from the source. If this limit is hit, i.e. if there are more tiles that could be loaded, a notification will be shown in QGIS.
 
 ### Cartographic Layer Ordering
 If enabled, the layers will be created in a predefined ordering, that is shown below.
