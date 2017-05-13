@@ -11,7 +11,7 @@
 
 ## Options
 ### Tile Limit
-If the option *Limit the number of loaded tiles" is enabled, this is the maximum number of tiles, that will be loaded from the source. If this limit is hit, i.e. if there are more tiles that could be loaded, a notification will be shown in QGIS.
+If the option **Limit the number of loaded tiles** is enabled, this is the maximum number of tiles, that will be loaded from the source. If this limit is hit, i.e. if there are more tiles that could be loaded, a notification will be shown in QGIS.
 
 ### Cartographic Layer Ordering
 If enabled, the layers will be created in a predefined ordering, that is shown below.
@@ -35,10 +35,10 @@ If enabled, the layers will be created in a predefined ordering, that is shown b
 tbd
 
 ### Tile Merging
-If the option *Merge Tiles* is enabled, overlapping features on the same layer will be merged into one feature. This can be useful if you want to analyze areas, that are overlapping tile boundaries. Notice, that this makes the loading process significantly slower.
+If the option **Merge Tiles** is enabled, overlapping features on the same layer will be merged into one feature. This can be useful if you want to analyze areas, that are overlapping tile boundaries. Notice, that this makes the loading process significantly slower.
 
 ### Zoom
 The zoom level for which the tiles will be loaded can either be set to "Max. Zoom" or it can be set manually. Notice, that not all sources provide the necessary metadata to automatically determine the minimum and maximum available zoom levels.
 
 ### Predefined Styling
-The option *Apply predefined OpenMapTiles style* is enabled by default and applies a styling similar to OpenStreetMap. This works only with sources (file and server) from OpenMapTiles.
+The option **Apply predefined OpenMapTiles style** is enabled by default and applies a styling similar to OpenStreetMap. This works only with sources (file and server) from OpenMapTiles.
