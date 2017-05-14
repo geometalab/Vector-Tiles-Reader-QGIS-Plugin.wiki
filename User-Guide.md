@@ -15,6 +15,14 @@
 If you wish to load more data, you can use the reload functionality: **Vector > Vector Tiles Reader > Reload**
 Notice, that this option is only enabled, if you'd already successfully connected to a source. The reload option only works for the current connection.
 
+## Predefined Data Sources
+The plugin comes with multiple data sources, ready to use.
+### Files
+There are mbtiles file coming with the plugin. The folder containing the sample files opens automatically if a new file connection is created and the browse button is clicked. If that doesn't work or you've already navigated away, the files can be found at '%userprofile%/.qgis2/python/plugins/vector_tiles_reader'.
+
+### Online
+One predefined connection **OpenMapTiles.com** is already included and can be used by just clicking "Connect" and "Add".
+
 ## Options
 ### Tile Limit
 If the option **Limit the number of loaded tiles** is enabled, this is the maximum number of tiles, that will be loaded from the source. If this limit is hit, i.e. if there are more tiles that could be loaded, a notification will be shown in QGIS.
