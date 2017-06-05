@@ -46,7 +46,7 @@ If enabled, the layers will be created in a predefined ordering, that is shown b
 14. landuse
 
 ### Auto Reload
-tbd
+After a connection to any source has been established, tiles for the currently visible extent can be loaded by clicking **Load features overlapping the view extent ({your source name})**
 
 ### Tile Merging
 If the option **Merge Tiles** is enabled, overlapping features on the same layer will be merged into one feature. This can be useful if you want to analyze areas, that are overlapping tile boundaries. Notice, that this makes the loading process significantly slower.
