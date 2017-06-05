@@ -15,7 +15,7 @@
 If you wish to load more data, you can use the reload functionality: **Vector > Vector Tiles Reader > Reload**
 Notice, that this option is only enabled, if you'd already successfully connected to a source. The reload option only works for the current connection.
 
-## Predefined Data Sources
+## Sample files and predefined Data Sources
 The plugin comes with multiple data sources, ready to use.
 ### Files
 There are mbtiles file coming with the plugin. The folder containing the sample files opens automatically if a new file connection is created and the browse button is clicked. If that doesn't work or you've already navigated away, the files can be found at '%userprofile%/.qgis2/python/plugins/vector_tiles_reader'.
