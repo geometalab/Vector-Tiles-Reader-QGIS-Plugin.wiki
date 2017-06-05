@@ -56,3 +56,6 @@ The zoom level for which the tiles will be loaded can either be set to "Max. Zoo
 
 ### Predefined Styling
 The option **Apply predefined OpenMapTiles style** is enabled by default and applies a styling similar to OpenStreetMap. This works only with sources (file and server) from OpenMapTiles.
+
+## Cache
+The plugins makes use of some caching in order to improve the reloading performance. The cache can be cleared by **Vector > Vector Tils Reader > Clear Cache**
