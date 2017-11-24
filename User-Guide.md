@@ -7,9 +7,13 @@
 * **Vector > Vector Tiles Reader > Add Vector Tiles Layer...**
 2. Connect to the predefined **OpenMapTiles** server by clicking on **Connect** or create an own connection
 3. As soon as the connection has been established, the available layers are shown in the list and the **Add** button is enabled. Click it. If you wish to only load specific layers, select them by clicking on it (CTRL+Click for multi selection). To clear the selection, click into the white area in the layer-list.
-4. The tiles matching your current canvas extent will be loaded*. Due to the default settings, a maximum number of 20 tiles will be loaded.
+4. The tiles matching your current canvas extent will be loaded*.
 
 * If the source is a mbtiles file and none of its tiles are inside the bounds, the tiles will be loaded anyway. However, the tile limit is still respected.
+
+## Layer Naming
+Layers are automatically created in groups. The root node of the layer tree will be named like the connection the data is loaded from. Then each layer will be placed in a group with the same name as the layer. Since there are three geometric types (Point, LineString and Polygon) at most three layers will be in one group.
+Once a layer is in a group, it won't be removed or renamed, only its datasource will be updated.
 
 ## Load More Tiles
 If you wish to load more data, you can use the reload functionality: **Vector > Vector Tiles Reader > Reload**
