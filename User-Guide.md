@@ -58,8 +58,9 @@ If the option **Merge Tiles** is enabled, overlapping features on the same layer
 ### Zoom
 The zoom level for which the tiles will be loaded can either be set to "Max. Zoom" or it can be set manually. Notice, that not all sources provide the necessary metadata to automatically determine the minimum and maximum available zoom levels.
 
-### Predefined Styling
-The option **Apply predefined OpenMapTiles style** is enabled by default and applies a styling similar to OpenStreetMap. This works only with sources (file and server) from OpenMapTiles.
+### Inspection Mode
+In the inspection mode, the tiles will stay untouched and displayed as received from the source. In all other modes, Points located outside of its tile, will be removed.
+
 
 ## Tile Export
 You can export the loaded layers into an **mbtiles file**. If you loaded tiles from multiple sources, only the first will be exported (a warning will be shown if this is about to happen and you can cancel the export if you wish).
