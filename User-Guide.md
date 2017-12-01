@@ -61,10 +61,5 @@ The zoom level for which the tiles will be loaded can either be set to "Max. Zoo
 ### Inspection Mode
 In the inspection mode, the tiles will stay untouched and displayed as received from the source. In all other modes, Points located outside of its tile, will be removed.
 
-
-## Tile Export
-You can export the loaded layers into an **mbtiles file**. If you loaded tiles from multiple sources, only the first will be exported (a warning will be shown if this is about to happen and you can cancel the export if you wish).
-You can either export all layers (by making sure none are selected) or only specific layers by selecting them.
-
 ## Cache
 The plugins makes use of some caching in order to improve the reloading performance. The cache can be cleared by **Vector > Vector Tils Reader > Clear Cache**
