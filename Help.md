@@ -21,6 +21,21 @@ In the root folder of the directory-structure, there needs to be a file _metadat
 - bounds (optional, world-bounds will be assumed if not available)
 - crs / srs (optional, EPSG:3857 will be assumed if not available)
 
+Furthermore, the directory (starting from the folder where the metadata.json is located) requires the following structure:
+
+**/{z}/{x}/{y}.pbf**
+
+Example:
+
+The tile (1,2) from zoom-level 0 will be located at:
+```
+/root-dir/
+  metadata.json
+  /0
+    /1
+      /2.pbf
+```
+
 **Example**
 
 ```json
