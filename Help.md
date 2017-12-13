@@ -1,5 +1,3 @@
-# Help
-
 ## Quick Start
 
 1. Once you have the plugin installed, you can add a vector tile layer by using one of the two menus:
