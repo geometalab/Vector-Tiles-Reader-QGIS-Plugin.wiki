@@ -9,6 +9,74 @@
 
 * If the source is a mbtiles file and none of its tiles are inside the bounds, the tiles will be loaded anyway. However, the tile limit is still respected.
 
+## Connections
+### Directory
+A directory can be used as extremly fast tile source. To make that work, some conditions have to be fulfilled:
+#### metadata.json
+In the root folder of the directory-structure, there needs to be a file _metadata.json_ with about the following content (TileJSON alike):
+- minzoom (required)
+- maxzoom (required)
+- vector_layers (required, either directly or in the value _**json**_ (see the example below, it contains both, _**vector_layers**_ directly and as json in through the key json)
+- scheme (optional, 'xyz' will be assumed if not available)
+- bounds (optional, world-bounds will be assumed if not available)
+- crs / srs (optional, EPSG:3857 will be assumed if not available)
+
+**Example**
+
+```json
+{
+	"attribution": "",
+	"basename": "osm_line_small",
+	"bounds": "[8.22821,47.20934,8.28255,47.23532]",
+	"center": "[8.25538,47.22233,2]",
+	"description": "osm_line_small",
+	"format": "pbf",
+	"id": "osm_line_small",
+	"json": "{\"vector_layers\":[{\"description\":\"\",\"fields\":{\"access\":\"\",\"addr:housename\":\"\",\"addr:housenumber\":\"\",\"addr:interpolation\":\"\",\"admin_level\":\"\",\"aerialway\":\"\",\"aeroway\":\"\",\"amenity\":\"\",\"area\":\"\",\"barrier\":\"\",\"bicycle\":\"\",\"boundary\":\"\",\"brand\":\"\",\"bridge\":\"\",\"building\":\"\",},\"id\":\"planet_osm_line\",\"maxzoom\":22,\"minzoom\":0}]}",
+	"maxzoom": 6,
+	"minzoom": 0,
+	"name": "osm_line_small",
+	"vector_layers": [{
+			"maxzoom": 14,
+			"fields": {
+				"class": "String"
+			},
+			"minzoom": 0,
+			"id": "water",
+			"description": ""
+		}, {
+			"maxzoom": 14,
+			"minzoom": 0,
+			"id": "waterway",
+			"description": ""
+		}, {
+			"maxzoom": 14,
+			"fields": {
+				"class": "String",
+				"subclass": "String"
+			},
+			"minzoom": 0,
+			"id": "landcover",
+			"description": ""
+		}, {
+			"maxzoom": 14,
+			"fields": {
+				"class": "String"
+			},
+			"minzoom": 0,
+			"id": "landuse",
+			"description": ""
+		}, {
+			"maxzoom": 14,
+			"minzoom": 0,
+			"id": "mountain_peak",
+			"description": ""
+		}
+	]
+}
+```
+
+
 ## Layer Naming
 Layers are automatically created in groups. The root node of the layer tree will be named like the connection the data is loaded from. Then each layer will be placed in a group with the same name as the layer. Since there are three geometric types (Point, LineString and Polygon) at most three layers will be in one group.
 Once a layer is in a group, it won't be removed or renamed, only its datasource will be updated.
