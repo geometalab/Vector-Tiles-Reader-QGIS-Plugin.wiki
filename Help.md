@@ -105,11 +105,11 @@ Notice, that this option is only enabled, if you'd already successfully connecte
 
 ## Sample files and predefined Data Sources
 The plugin comes with multiple data sources, ready to use.
-### Files
+### MBTiles
 There are mbtiles file coming with the plugin. The folder containing the sample files opens automatically if a new file connection is created and the browse button is clicked. If that doesn't work or you've already navigated away, the files can be found at '%userprofile%/.qgis2/python/plugins/vector_tiles_reader'.
 
-### Online
-One predefined connection **OpenMapTiles.com** is already included and can be used by just clicking "Connect" and "Add".
+### Server
+Several predefined connections are already included and can be used by just clicking "Connect" and "Add".
 
 ## Options
 ### Tile Limit
