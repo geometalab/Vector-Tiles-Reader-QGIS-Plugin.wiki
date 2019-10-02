@@ -3,7 +3,7 @@
 1. Once you have the plugin installed, you can add a vector tile layer by using one of the two menus:
 * **Layer > Add Layer > Add Vector Tiles Layer...** 
 * **Vector > Vector Tiles Reader > Add Vector Tiles Layer...**
-2. Connect to the predefined **OpenMapTiles** server by clicking on **Connect** or create an own connection
+2. Connect to a predefined server by clicking on **Connect** or create an own connection
 3. As soon as the connection has been established, the available layers are shown in the list and the **Add** button is enabled. Click it. If you wish to only load specific layers, select them by clicking on it (CTRL+Click for multi selection). To clear the selection, click into the white area in the layer-list.
 4. The tiles matching your current canvas extent will be loaded*.
 
